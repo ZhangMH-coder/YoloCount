@@ -5,6 +5,8 @@ This repository hosts public Windows release packages for YoloCount.
 Source code, project runtime data, customer records, and credentials are not
 stored here. Download the latest portable package from the Releases page.
 
+Latest release: https://github.com/ZhangMH-coder/YoloCount/releases/latest
+
 ## Packages
 
 - Windows x64 portable build
